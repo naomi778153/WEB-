@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Best Practice Form</title>
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+            background-color: #f9f9f9;
+        }
+        form {
+            max-width: 600px;
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        fieldset {
+            margin-bottom: 1.5rem;
+            border: 1px solid #ccc;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 0.5rem;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 0.5rem;
+            margin-top: 0.25rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .inline {
+            width: auto;
+            margin-right: 0.5rem;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<h1>User Registration Form</h1>
+
+
+<form action="/submit" method="POST" autocomplete="on" novalidate>
+    
+   
+    <fieldset>
+        <legend>Personal Information</legend>
+
+       
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@domain.com" autocomplete="email" required>
+
+       
+        <label for="userid">User ID (readonly):</label>
+        <input type="text" id="userid" name="userid" value="USR-00123" readonly>
+    </fieldset>
+
+    
+    <fieldset>
+        <legend>Preferences</legend>
+
+       
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male" class="inline" required>
+        <label for="male" class="inline">Male</label>
+        
+        <input type="radio" id="female" name="gender" value="female" class="inline" required>
+        <label for="female" class="inline">Female</label>
+        
+        <input type="radio" id="other" name="gender" value="other" class="inline" required>
+        <label for="other" class="inline">Other</label>
+
+        
+        <label>Interests:</label>
+        <input type="checkbox" id="coding" name="interests" value="coding" class="inline">
+        <label for="coding" class="inline">Coding</label>
+        
+        <input type="checkbox" id="music" name="interests" value="music" class="inline">
+        <label for="music" class="inline">Music</label>
+        
+        <input type="checkbox" id="sports" name="interests" value="sports" class="inline">
+        <label for="sports" class="inline">Sports</label>
+
+        
+        <label for="country">Select Your Country:</label>
+        <select id="country" name="country" required>
+            <option value="">-- Select a country --</option>
+            <option value="ke">Kenya</option>
+            <option value="us">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="ca">Canada</option>
+        </select>
+    </fieldset>
+
+   
+    <fieldset>
+        <legend>Additional Details</legend>
+
+       
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="18" max="100" required>
+
+       
+        <label for="comments">Additional Comments:</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Enter any additional details..."></textarea>
+    </fieldset>
+
+   
+    <button type="submit">Submit</button>
+    <button type="reset" style="background-color:#ccc; color:black;">Reset</button>
+
+</form>
+
+</body>
+</html>
